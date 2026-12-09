@@ -10,13 +10,12 @@
     <div class="form">
         <h2>Input data siswa</h2>
         <form action="insertuser.php" method="POST">
-            <label>ID</label>
-            <input type="text" name="id" placeholder="Ketik ID" required>
+        
             <label>Username</label>
             <input type="text" name="username" placeholder="ketik username" required>
             <label>Password</label>
-            <input type="text" name="pass" placeholder="ketik password" required>
-            <label>Nama siswa</label>
+            <input type="password" name="pass" placeholder="ketik password" required>
+            <label>Nama</label>
             <input type="text" name="nama" placeholder="ketik nama" required>
             <label>Role</label>
             <select name="role">
