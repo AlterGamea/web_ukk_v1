@@ -13,5 +13,5 @@
 
     $konek->close();
 
-    header("Location: formuser.php");
+    header("Location: tampilanuser.php");
 ?>
